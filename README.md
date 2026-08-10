@@ -28,8 +28,7 @@ rajat = {
     "education"   : "B.Tech CSE @ JK Lakshmipat University (2022–2026)",
     "focus"       : ["LLM Orchestration", "Agentic Workflows", "AI Automation"],
     "currently"   : "Building AI systems that eliminate manual processes at scale",
-    "certified"   : "Google Data Analytics Professional (2026)",
-    "fun_fact"    : "I route LLMs like a load balancer — always with a fallback 😄"
+    "certified"   : "Google Data Analytics Professional (2026)"
 }
 ```
 
